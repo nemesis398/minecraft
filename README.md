@@ -1,3 +1,6 @@
+> [!NOTE]
+> **This is my fork of the Catppuccin pack.** It brings Mocha Mauve to Minecraft 26.3, and to the screens of mods like Better Statistics Screen. The work is on the branch [`local/mc-26.3`](https://github.com/nemesis398/minecraft/tree/local/mc-26.3), and [`tools-26.3/`](https://github.com/nemesis398/minecraft/tree/local/mc-26.3/tools-26.3) explains every step of the build. There is no download for 26.3 yet. For all other versions and flavors, use the [original](https://github.com/catppuccin/minecraft), which the rest of this page is about.
+
 <h3 align="center">
 	<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/logos/exports/1544x1544_circle.png" width="100" alt="Logo"/><br/>
 	<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/misc/transparent.png" height="30" width="0px"/>
